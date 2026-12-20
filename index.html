@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111213">
+  <script>document.documentElement.classList.add('is-loading');if('scrollRestoration'in history)history.scrollRestoration='manual';if(location.hash)history.replaceState(null,'',location.href.split('#')[0]);window.addEventListener('load',()=>window.scrollTo(0,0),{once:true})</script>
+  <title>Riviera Drive — автотехцентр</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preload" as="image" href="assets/hero-car.webp" fetchpriority="high">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#111213;--gold:#d6b46a;--white:#fff;--muted:rgba(255,255,255,.42);--u:.0520833333cqw;--ease:cubic-bezier(.2,.75,.2,1)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;background:var(--ink)}body{margin:0;background:var(--ink);color:var(--white);font-family:Inter,Arial,sans-serif;font-weight:300;overflow-x:hidden}a{color:inherit;text-decoration:none}button{font:inherit;color:inherit}.wrap{width:100%;max-width:1920px;margin:0 auto}.section{height:56.25cqw;position:relative;overflow:hidden;background:var(--ink);container-type:inline-size}.eyebrow{position:absolute;left:7.32cqw;top:6.1cqw;color:var(--gold);font-size:1.411cqw;letter-spacing:-.071cqw;font-weight:200;white-space:nowrap}.eyebrow:before{content:"";position:absolute;width:4.17cqw;height:1px;background:var(--gold);left:-4.74cqw;top:50%}.section-title{position:absolute;left:2.6cqw;top:7.24cqw;font-weight:700;font-size:4.396cqw;line-height:1;letter-spacing:-.22cqw;margin:0;white-space:nowrap}.gold{color:var(--gold)}
+    .hero{background:#050505}.hero-photo{position:absolute;z-index:0;filter:brightness(.48) saturate(.7);inset:-.6cqw; width:calc(100% + 1.2cqw);height:calc(100% + 1.2cqw);object-fit:cover;object-position:center 46%;animation:heroDrift 28s ease-in-out infinite alternate}.hero-shade{position:absolute;z-index:3;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.94) 0%,rgba(0,0,0,.78) 24%,rgba(0,0,0,.48) 58%,rgba(0,0,0,.18) 100%);pointer-events:none}.hero-content,.hours{z-index:4}.hero-header{position:absolute;z-index:5;top:-.57cqw;left:-1.25cqw;width:101.72cqw;height:7.34cqw;background:rgba(17,18,19,.97);border:0;border-bottom:1px solid rgba(255,255,255,.2);display:flex;align-items:center;padding:0 3.8cqw;gap:1cqw}.brand{display:flex;align-items:center;gap:.55cqw;flex:0 0 22cqw}.brand-mark{width:4.84cqw;height:4.79cqw;object-fit:contain;flex:0 0 auto}.brand-name{font-size:1.022cqw;line-height:1.04;font-weight:800;white-space:nowrap}.brand-name span{display:block;font-size:.781cqw;font-weight:200;margin-top:.16cqw}.nav{display:flex;align-items:center;justify-content:center;gap:3.88cqw;flex:1;font-size:1.148cqw;white-space:nowrap}.nav a{transition:color .25s}.nav a:hover,.phone{color:var(--gold)}.phone{font-size:1.177cqw;white-space:nowrap;margin-left:1.1cqw}.button{display:inline-flex;align-items:center;justify-content:center;background:var(--gold);border:1px solid rgba(255,255,255,.55);border-radius:.94cqw;color:var(--ink);font-weight:400;white-space:nowrap;transition:transform .35s var(--ease),box-shadow .35s,background .35s}.button:hover{transform:translateY(-3px);box-shadow:0 12px 32px rgba(214,180,106,.27);background:#e2c47e}.header-button{height:3.96cqw;padding:0 1.3cqw;font-size:1.277cqw;margin-left:auto}.hero-content{position:absolute;left:2.6cqw;top:19.22cqw}.hero-eyebrow{position:relative;left:4.72cqw;top:0;font-size:1.411cqw;color:var(--gold);font-weight:200;letter-spacing:-.071cqw;white-space:nowrap}.hero-eyebrow:before{content:"";position:absolute;width:4.17cqw;height:1px;background:var(--gold);left:-4.72cqw;top:50%}.hero h1{font-size:6.94cqw;letter-spacing:-.347cqw;line-height:.8;font-weight:600;margin:0;white-space:nowrap}.hero h1 span{display:block;margin-top:0}.hero-copy{font-size:1.563cqw;letter-spacing:-.078cqw;line-height:1.18;max-width:41.8cqw;margin:2.48cqw 0 0}.hero-actions{display:flex;align-items:center;gap:1.4cqw;margin-top:3.28cqw}.hero-actions .button,.hero-actions .text-link{height:3.91cqw;padding:0 1.98cqw;font-size:1.563cqw;letter-spacing:-.078cqw;border-radius:2.76cqw}.hero-actions .text-link{display:flex;align-items:center;justify-content:center;border:1px solid rgba(255,255,255,.42);background:rgba(255,255,255,.065);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:inset 0 1px 0 rgba(255,255,255,.17);transition:color .25s,background .3s,border-color .3s,transform .35s var(--ease)}.hero-actions .text-link:hover{color:var(--white);background:rgba(255,255,255,.13);border-color:rgba(255,255,255,.72)}.hours{position:absolute;left:79.27cqw;top:42.77cqw}.hours strong{display:block;color:var(--gold);font-weight:300;font-size:2.9cqw;letter-spacing:-.145cqw;white-space:nowrap}.hours span{display:block;margin:.36cqw 0 0 .48cqw;font-size:1.8cqw;letter-spacing:-.09cqw;white-space:nowrap}
+    .ticker{height:4.79cqw;min-height:0;border-top:1px solid rgba(255,255,255,.44);border-bottom:1px solid rgba(255,255,255,.2);display:flex;align-items:center;overflow:hidden;background:var(--ink)}.ticker-track{display:flex;align-items:center;gap:3.08cqw;width:max-content;animation:marquee 35s linear infinite}.ticker-track span{font-size:1.658cqw;letter-spacing:-.083cqw;font-weight:200;white-space:nowrap}.ticker img{width:2.96cqw;height:2.96cqw}
+    .services .section-title{top:7.24cqw}.services .eyebrow{top:6.1cqw}.service-grid{position:absolute;left:2.71cqw;right:2.5cqw;top:18.23cqw;display:grid;grid-template-columns:repeat(2,1fr);gap:2.9cqw}.service-card{width:100%;height:27.55cqw;cursor:pointer;background:linear-gradient(135deg,rgba(255,255,255,.14),rgba(255,255,255,.045) 58%,rgba(255,255,255,.09));border:1px solid rgba(255,255,255,.32);backdrop-filter:blur(18px) saturate(1.15);-webkit-backdrop-filter:blur(18px) saturate(1.15);box-shadow:inset 0 1px 0 rgba(255,255,255,.22),0 10px 32px rgba(0,0,0,.2);position:relative;border-radius:1.72cqw;overflow:hidden;padding:1.25cqw 1.15cqw;transition:transform .45s var(--ease),box-shadow .45s,border-color .35s,background .35s}.service-card:focus-visible{outline:2px solid var(--gold);outline-offset:4px}.service-card:before{content:"";position:absolute;inset:-2cqw;background:radial-gradient(ellipse at 50% 75%,rgba(214,180,106,.2),transparent 65%);filter:blur(2.5cqw);opacity:.8;pointer-events:none}.service-card:hover{transform:translateY(-.5cqw);background:linear-gradient(135deg,rgba(255,255,255,.18),rgba(255,255,255,.065) 58%,rgba(255,255,255,.12));border-color:rgba(214,180,106,.52);box-shadow:inset 0 1px 0 rgba(255,255,255,.26),0 1.5cqw 4cqw rgba(214,180,106,.16)}.service-card h3{position:relative;z-index:2;font-size:2.31cqw;letter-spacing:-.116cqw;line-height:.9;margin:0;font-weight:700}.service-card p{position:relative;z-index:2;font-size:1.3cqw;letter-spacing:-.052cqw;line-height:1.12;max-width:24cqw;margin:1.2cqw 0 0;font-weight:200}.service-card-action{position:absolute;z-index:4;left:1.15cqw;right:auto;bottom:1.05cqw;display:inline-flex;align-items:center;gap:.5cqw;border:1px solid rgba(255,255,255,.35);border-radius:2cqw;padding:.62cqw 1cqw;background:rgba(255,255,255,.08);backdrop-filter:blur(12px);font-size:1.05cqw;line-height:1.1;font-weight:300;transition:background .25s,border-color .25s,transform .25s}.service-card:hover .service-card-action{border-color:rgba(214,180,106,.72);background:rgba(214,180,106,.16);transform:translateY(-2px)}.service-card img{position:absolute;z-index:1;object-fit:contain;transition:transform .7s var(--ease);pointer-events:none}.service-card:hover img{transform:scale(1.04) rotate(-2deg)}.service-card:nth-child(1) img{width:24cqw;height:22cqw;right:-.5cqw;bottom:-5.4cqw}.service-card:nth-child(2) img{width:27cqw;height:25cqw;right:-3.5cqw;bottom:-3.9cqw;transform:rotate(38.57deg)}.service-card:hover:nth-child(1) img{transform:translate(-.6cqw,-.6cqw) scale(1.08)}.service-card:hover:nth-child(2) img{transform:translate(-.6cqw,-.6cqw) scale(1.08) rotate(38.57deg)}.price{position:absolute;z-index:3;left:1.15cqw;bottom:1.4cqw;color:var(--gold);font-size:1.76cqw;font-weight:500;letter-spacing:-.088cqw}
+    .service-dialog{width:min(900px,calc(100vw - 36px));max-width:none;max-height:min(88vh,900px);padding:0;border:1px solid rgba(255,255,255,.28);border-radius:24px;background:rgba(17,18,19,.94);color:var(--white);box-shadow:0 28px 90px rgba(0,0,0,.55);backdrop-filter:blur(24px) saturate(1.15);overflow:auto}.service-dialog::backdrop{background:rgba(0,0,0,.72);backdrop-filter:blur(6px)}.service-dialog-inner{position:relative;padding:clamp(24px,4vw,48px)}.service-dialog-close{position:absolute;right:20px;top:18px;width:42px;height:42px;padding:0;display:grid;place-items:center;border-radius:50%;border:1px solid rgba(255,255,255,.32);background:rgba(255,255,255,.06);line-height:1;cursor:pointer}.service-dialog-close svg{display:block;width:17px;height:17px;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}.service-dialog-close:hover,.service-option:hover{border-color:rgba(214,180,106,.72);background:rgba(214,180,106,.1)}.service-dialog-heading{margin:0 56px 24px 0}.service-dialog-heading p{color:var(--gold);font-size:13px;letter-spacing:.08em;text-transform:uppercase;margin:0 0 10px}.service-dialog-heading h2{font-size:clamp(30px,4vw,48px);line-height:1.02;letter-spacing:-.04em;margin:0 0 10px}.service-dialog-heading span{display:block;color:rgba(255,255,255,.7);font-size:16px;line-height:1.45;max-width:660px}.service-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.service-option{min-height:58px;text-align:left;color:var(--white);font:inherit;line-height:1.3;border:1px solid rgba(255,255,255,.25);border-radius:14px;padding:12px 16px;background:linear-gradient(135deg,rgba(255,255,255,.1),rgba(255,255,255,.035));cursor:pointer;transition:background .25s,border-color .25s,transform .25s}.service-option:hover{transform:translateY(-2px)}.service-option:focus-visible,.service-dialog-close:focus-visible,.service-back:focus-visible{outline:2px solid var(--gold);outline-offset:3px}.service-detail{padding:20px 0 4px}.service-back{border:0;background:none;color:var(--gold);padding:0;margin:0 0 22px;cursor:pointer;font-size:14px}.service-detail h3{font-size:clamp(23px,3vw,34px);margin:0 0 10px}.service-detail p{font-size:16px;line-height:1.55;color:rgba(255,255,255,.76);margin:0;max-width:650px}.service-detail-label{color:var(--gold)!important;font-size:13px!important;line-height:1.3!important;margin:20px 0 10px!important}.service-detail-list{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}.service-detail-list li{border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:8px 12px;background:rgba(255,255,255,.055);font-size:14px;line-height:1.25;color:rgba(255,255,255,.88)}.service-contact{margin-top:26px;min-height:48px;padding:0 24px;font-size:16px;border-radius:14px}.service-dialog.is-detail .service-options,.service-dialog.is-detail .service-dialog-heading{display:none}.service-dialog:not(.is-detail) .service-detail{display:none}
+    .principles .section-title{top:13.13cqw;left:2.6cqw}.principles .eyebrow{top:10.47cqw}.principle-intro{position:absolute;right:2.6cqw;top:18.33cqw;width:43.4cqw;text-align:right;font-size:1.411cqw;line-height:1.05;font-weight:200}.principle-cards{position:absolute;left:2.6cqw;right:2.6cqw;top:29.27cqw;display:grid;grid-template-columns:repeat(3,1fr);gap:5.62cqw}.principle{height:19.95cqw;border-radius:1.88cqw;background:linear-gradient(135deg,rgba(255,255,255,.14),rgba(255,255,255,.045) 58%,rgba(255,255,255,.09));border:1px solid rgba(255,255,255,.32);backdrop-filter:blur(18px) saturate(1.15);-webkit-backdrop-filter:blur(18px) saturate(1.15);box-shadow:inset 0 1px 0 rgba(255,255,255,.22),0 10px 32px rgba(0,0,0,.18);padding:2.3cqw 1.4cqw;position:relative;overflow:hidden;transition:background .35s,transform .35s var(--ease),border-color .35s,box-shadow .35s}.principle:hover{background:linear-gradient(135deg,rgba(255,255,255,.19),rgba(255,255,255,.065) 58%,rgba(255,255,255,.12));border-color:rgba(214,180,106,.52);box-shadow:inset 0 1px 0 rgba(255,255,255,.28),0 10px 32px rgba(0,0,0,.22);transform:translateY(-.3cqw)}.principle:after{content:"";position:absolute;left:0;right:0;bottom:0;height:.18cqw;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .45s}.principle:hover:after{transform:scaleX(1)}.principle small{font-size:1.924cqw;font-weight:100}.principle h3{position:absolute;left:1.4cqw;bottom:1.4cqw;font-size:2.08cqw;line-height:1.1;font-weight:400;margin:0;max-width:25cqw}
+    .process-card{position:absolute;left:2.5cqw;right:2.5cqw;top:2.55cqw;bottom:2.55cqw;background:rgba(255,255,255,.04);border-radius:1.98cqw;overflow:hidden}.process-photo{position:absolute;left:0;top:.16cqw;width:43.55cqw;height:48.23cqw;object-fit:cover;object-position:center;clip-path:inset(0 0 0 0);transition:transform 1s var(--ease)}.process-card:hover .process-photo{transform:scale(1.025)}.process-content{position:absolute;left:46.15cqw;right:7.2cqw;top:2.35cqw;bottom:2cqw}.process-content h2{font-size:4.395cqw;letter-spacing:-.22cqw;line-height:.76;font-weight:700;margin:0}.process-content>p{font-size:1.266cqw;line-height:1.08;letter-spacing:-.063cqw;max-width:37.5cqw;margin:1.8cqw 0 0;font-weight:300}.steps{margin-top:4.55cqw}.step{height:7.14cqw;border-top:1px solid rgba(255,255,255,.3);display:grid;grid-template-columns:3.4cqw 1fr;column-gap:0;position:relative;padding-top:.75cqw}.step:last-child{border-bottom:1px solid rgba(255,255,255,.3)}.step b{font-size:2.35cqw;font-weight:100;color:var(--gold)}.step h3{font-size:2.345cqw;line-height:.95;font-weight:300;margin:.1cqw 0 .65cqw}.step p{grid-column:2;font-size:1.156cqw;line-height:1;letter-spacing:-.058cqw;margin:0;font-weight:200}.process-note{position:absolute;bottom:1.7cqw;left:0;font-size:.915cqw;font-weight:100;width:16cqw;line-height:1.2}.process-button{position:absolute;right:1.45cqw;bottom:1.43cqw;padding:1.04cqw 1.98cqw;border-radius:2.76cqw;font-size:1.563cqw}
+    .gallery .section-title,.reviews .section-title{top:3.75cqw;left:2.6cqw}.gallery .eyebrow,.reviews .eyebrow{top:1.67cqw}.empty-panel{position:absolute;left:2.6cqw;right:3.07cqw;top:9.95cqw;height:43.13cqw;border:3px dashed rgba(255,255,255,.7);border-radius:2.97cqw;background:rgba(217,217,217,.09);display:flex;align-items:center;justify-content:center;text-align:center;padding:2cqw}.empty-panel p{font-weight:200;font-size:1.49cqw;line-height:1.12;letter-spacing:-.071cqw;margin:0}.reviews .empty-panel{right:3.07cqw}
+    .corporate-wrap{position:absolute;left:2.43cqw;right:2.43cqw;top:10.3cqw;height:36.24cqw;border-radius:2.24cqw;overflow:hidden}.corporate-photo{position:absolute;inset:-11.85cqw -5.2cqw;width:106.5%;height:164%;object-fit:cover;transition:transform 1.2s var(--ease)}.corporate-wrap:hover .corporate-photo{transform:scale(1.025)}.corporate-shade{position:absolute;inset:-1cqw;background:linear-gradient(90deg,rgba(0,0,0,.88),rgba(0,0,0,.52) 56%,rgba(0,0,0,.24))}.corporate-copy{position:absolute;left:3.18cqw;top:calc(6.69cqw - 9px)}.corporate-copy .eyebrow{position:relative;left:5.55cqw;top:0;font-size:1.726cqw}.corporate-copy .eyebrow:before{width:5.1cqw;left:-5.55cqw}.corporate-copy h2{font-size:5.375cqw;letter-spacing:-.27cqw;line-height:.75;font-weight:700;margin:2.1cqw 0 0}.corporate-copy h2 span{display:block;margin-top:.6cqw}.corporate-copy p{font-size:1.549cqw;line-height:.9;letter-spacing:-.077cqw;max-width:46cqw;margin:2.3cqw 0 0}.corporate-copy .button{height:4.8cqw;padding:0 1.6cqw;font-size:1.56cqw;border-radius:1.15cqw;margin-top:5.96cqw}
+    .faq{height:76cqw}.faq .section-title{top:10.73cqw;left:2.6cqw}.faq .eyebrow{top:8.65cqw}.faq-note{position:absolute;left:2.6cqw;top:18.39cqw;color:rgba(255,255,255,.36);font-size:1.411cqw;letter-spacing:-.071cqw}.faq-list{position:absolute;left:2.6cqw;right:2.6cqw;top:23.85cqw}.faq-item{border-top:1px solid rgba(255,255,255,.28);min-height:5.8cqw;position:relative}.faq-item:last-child{border-bottom:1px solid rgba(255,255,255,.28)}.faq-question{border:0;background:none;width:100%;min-height:5.8cqw;padding:0 7.4cqw 0 0;text-align:left;display:flex;align-items:center;cursor:pointer;font-size:1.411cqw;letter-spacing:-.071cqw;font-weight:200}.faq-question:focus-visible{outline:1px solid var(--gold);outline-offset:-6px}.faq-icon{position:absolute;right:6.56cqw;top:50%;width:1.93cqw;height:1.93cqw;transform:translateY(-50%);transition:transform .4s var(--ease)}.faq-icon img{width:100%;height:100%;object-fit:contain;transition:transform .4s var(--ease)}.faq-item[open] .faq-icon img{transform:rotate(45deg)}.faq-answer{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s var(--ease);padding-right:10cqw}.faq-item[open] .faq-answer{grid-template-rows:1fr}.faq-answer>div{overflow:hidden}.faq-answer p{font-size:1.14cqw;line-height:1.5;color:rgba(255,255,255,.62);max-width:58cqw;margin:0 0 1.4cqw;opacity:0;transform:translateY(-.5cqw);transition:opacity .3s,transform .3s}.faq-item[open] .faq-answer p{opacity:1;transform:translateY(0);transition-delay:.08s}
+    .contacts .section-title{top:10.1cqw;left:2.6cqw}.contacts .eyebrow{top:8.02cqw}.contact-grid{position:absolute;left:2.6cqw;top:20.42cqw;display:grid;grid-template-columns:24.1cqw 24.1cqw;grid-template-rows:11.5cqw 16.2cqw;gap:1.4cqw}.contact-card{background:linear-gradient(135deg,rgba(255,255,255,.14),rgba(255,255,255,.045) 58%,rgba(255,255,255,.09));border:1px solid rgba(255,255,255,.32);backdrop-filter:blur(18px) saturate(1.15);-webkit-backdrop-filter:blur(18px) saturate(1.15);box-shadow:inset 0 1px 0 rgba(255,255,255,.22),0 10px 32px rgba(0,0,0,.18);border-radius:.7cqw;padding:2.08cqw 1.73cqw;position:relative;display:flex;flex-direction:column;justify-content:space-between}.contact-card label{font-size:1.55cqw;color:var(--gold);font-weight:400}.contact-card p{font-size:1.55cqw;line-height:1.06;margin:0;font-weight:200}.social-card{justify-content:flex-start;gap:1.15cqw}.social-links{display:grid;grid-template-columns:1fr;gap:.62cqw}.social-link{height:3.55cqw;min-height:3.55cqw;display:flex;align-items:center;gap:.8cqw;padding:.55cqw .8cqw;border:1px solid rgba(215,181,107,.3);border-radius:.55cqw;background:linear-gradient(120deg,rgba(255,255,255,.1),rgba(255,255,255,.035));color:var(--white);transition:transform .25s ease,border-color .25s ease,background .25s ease}.social-link:hover{transform:translateY(-2px);border-color:rgba(215,181,107,.78);background:linear-gradient(120deg,rgba(215,181,107,.18),rgba(255,255,255,.055))}.social-icon{width:2.35cqw;height:2.35cqw;display:grid;place-items:center;border-radius:.42cqw;background:rgba(215,181,107,.14);color:var(--gold);font-size:1.1cqw;font-weight:700;flex:none}.social-icon svg{width:1.3cqw;height:1.3cqw;display:block;fill:none;stroke:currentColor;stroke-width:1.8}.social-link-copy{display:flex;flex-direction:column;gap:.12cqw}.social-link-copy strong{font-size:1.18cqw;font-weight:500}.social-link-copy small{font-size:.82cqw;color:rgba(255,255,255,.62);font-weight:300}.map-placeholder{position:absolute;left:59.1cqw;top:20.2cqw;width:38.33cqw;height:29.17cqw;border-radius:1.72cqw;background:#171819;border:1px solid rgba(255,255,255,.32);box-shadow:inset 0 1px 0 rgba(255,255,255,.22),0 10px 32px rgba(0,0,0,.18);display:block;overflow:hidden;color:inherit;text-decoration:none;cursor:pointer}.map-placeholder img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;border:0;pointer-events:none}.map-placeholder:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,9,10,.02) 28%,rgba(8,9,10,.72));pointer-events:none}.map-caption{position:absolute;z-index:1;left:1.5cqw;right:1.5cqw;bottom:1.5cqw;display:flex;align-items:center;justify-content:space-between;gap:1cqw;padding:1.05cqw 1.25cqw;background:rgba(7,8,9,.9);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid rgba(215,181,107,.52);border-radius:.85cqw;color:#fff;text-shadow:0 1px 3px #000}.map-caption strong{display:block;color:var(--gold);font-size:1.55cqw;font-weight:500;margin-bottom:.35cqw}.map-caption span{display:block;font-size:1.1cqw;line-height:1.25;font-weight:400}.map-hint{flex:none;color:var(--gold);font-size:1.05cqw!important;border:1px solid rgba(215,181,107,.55);border-radius:999px;padding:.55cqw .8cqw;background:rgba(215,181,107,.1);white-space:nowrap}
+    .footer{height:11.77cqw;position:relative;background:var(--ink);container-type:inline-size}.footer .brand{position:absolute;left:2.6cqw;top:1.51cqw;gap:.55cqw}.footer .brand-mark{width:4.84cqw;height:4.79cqw}.footer-nav{position:absolute;left:39.43cqw;top:3.3cqw;display:flex;gap:7.69cqw;font-size:1.148cqw}.footer .button{position:absolute;right:2.6cqw;top:1.95cqw;height:3.96cqw;padding:0 1.3cqw;font-size:1.277cqw}.legal{position:absolute;top:auto;bottom:.5cqw;left:10cqw;right:10cqw;text-align:center;font-weight:100;font-size:1.025cqw;letter-spacing:-.05cqw;margin:0}
+    .reveal{opacity:0;transform:translateY(1.6cqw);transition:opacity .8s var(--ease),transform .8s var(--ease)}.reveal.in-view{opacity:1;transform:none}.reveal-text{opacity:0;transform:translateY(1.2cqw);filter:blur(3px);transition:opacity .8s var(--ease),transform .8s var(--ease),filter .8s var(--ease);transition-delay:var(--reveal-delay,0ms)}.reveal-text.in-view{opacity:1;transform:none;filter:none}.service-card.reveal:nth-child(2){transition-delay:.08s}.service-card.reveal:nth-child(3){transition-delay:.16s}.principle.reveal:nth-child(2){transition-delay:.1s}.principle.reveal:nth-child(3){transition-delay:.2s}
+    @keyframes marquee{to{transform:translateX(-50%)}}@keyframes heroDrift{from{transform:scale(1.01) translate3d(0,0,0)}to{transform:scale(1.055) translate3d(-.4%,.4%,0)}}
+    @media(min-width:761px){.corporate-photo{transform:scale(1.06);transform-origin:50% 0}.corporate-wrap:hover .corporate-photo{transform:scale(1.1)}.corporate-copy .button{transform:translateY(-11px)}.corporate-copy .button:hover{transform:translateY(-14px)}.process-photo{left:0;top:0;bottom:auto;width:43.55cqw;height:100%;object-fit:cover;object-position:center}.faq{height:auto;min-height:56.25cqw;overflow:visible}.faq-list{position:relative;left:auto;right:auto;top:23.85cqw;margin:0 2.6cqw 26.35cqw}}
+    @media(max-width:760px){:root{--u:1px}.section{height:auto;min-height:0;padding:76px 22px;overflow:hidden}.eyebrow,.hero-eyebrow{position:relative;left:20px;top:auto;font-size:12px;line-height:1.2;white-space:normal;margin:0 0 20px}.eyebrow:before,.hero-eyebrow:before{width:13px;left:-20px}.section-title{position:relative;left:auto!important;top:auto!important;font-size:clamp(32px,9vw,48px);line-height:.95;letter-spacing:-1.8px;white-space:normal;margin:0 0 36px}.hero{min-height:760px;padding:0}.hero-photo{inset:0;width:100%;height:100%;object-position:60% center}.hero-shade{background:linear-gradient(180deg,rgba(0,0,0,.94) 0%,rgba(0,0,0,.78) 24%,rgba(0,0,0,.48) 58%,rgba(0,0,0,.18) 100%)}.hero-header{left:0;top:0;width:100%;height:76px;padding:0 16px;gap:8px;flex-wrap:nowrap;align-content:center}.brand{flex:1 1 auto;gap:8px}.brand-mark{width:44px;height:44px}.brand-name{font-size:10px}.brand-name span{font-size:8px}.nav,.phone{display:none}.header-button{height:40px;padding:0 12px;font-size:12px;border-radius:10px;margin:0}.hero-content{left:22px;right:18px;top:185px}.hero-eyebrow{left:20px;font-size:12px}.hero h1{font-size:clamp(32px,8.5vw,46px);letter-spacing:-1.6px;line-height:.92;margin-top:22px;white-space:normal}.hero h1 span{margin-top:0}.hero-copy{font-size:16px;line-height:1.35;letter-spacing:-.3px;max-width:420px;margin-top:26px}.hero-actions{align-items:flex-start;flex-direction:column;gap:8px;margin-top:28px}.hero-actions .button,.hero-actions .text-link{height:48px;padding:0 19px;font-size:15px;border-radius:26px}.hours{left:22px;top:auto;bottom:36px}.hours strong{font-size:25px}.hours span{font-size:14px}.ticker{height:56px;padding:0}.ticker-track{gap:20px}.ticker-track span{font-size:14px}.ticker img{width:24px;height:24px}
+      .services,.principles,.process,.gallery,.reviews,.corporate,.faq,.contacts{padding:72px 22px}.services .eyebrow,.principles .eyebrow,.gallery .eyebrow,.reviews .eyebrow,.faq .eyebrow,.contacts .eyebrow{top:auto}.service-grid{position:relative;left:auto;right:auto;top:auto;grid-template-columns:1fr;gap:16px}.service-card{height:300px;border-radius:22px;padding:20px}.service-card h3{font-size:27px;letter-spacing:-.8px;white-space:normal;max-width:80%}.service-card p{font-size:16px;line-height:1.3;max-width:82%;margin-top:16px}.service-card-action{left:14px;right:auto;bottom:14px;gap:6px;border-radius:22px;padding:9px 12px;font-size:12px}.service-card:nth-child(n) img{width:72%;height:210px;right:-12%;bottom:-45px}.service-card:nth-child(2) img{width:64%;height:190px;right:-16%;bottom:-38px}.price{left:20px;bottom:18px;font-size:20px}.service-dialog{width:calc(100vw - 24px);max-height:90vh;border-radius:20px}.service-dialog-inner{padding:26px 20px}.service-dialog-close{right:14px;top:14px;width:38px;height:38px}.service-dialog-heading{margin-right:48px;margin-bottom:20px}.service-dialog-heading p{font-size:11px}.service-dialog-heading span,.service-detail p{font-size:14px}.service-detail-list{gap:6px}.service-detail-list li{font-size:12px;padding:7px 10px}.service-options{grid-template-columns:1fr;gap:8px}.service-option{min-height:50px;padding:10px 13px}.service-contact{width:100%;margin-top:20px}.principle-intro{position:relative;right:auto;top:auto;width:auto;text-align:left;font-size:15px;line-height:1.35;margin:-14px 0 28px}.principle-cards{position:relative;left:auto;right:auto;top:auto;grid-template-columns:1fr;gap:14px}.principle{height:180px;border-radius:20px;padding:22px}.principle small{font-size:17px}.principle h3{left:22px;bottom:22px;font-size:23px;max-width:80%}
+      .process{padding-top:26px;padding-bottom:26px}.process-card{position:relative;left:auto;right:auto;top:auto;bottom:auto;min-height:980px;border-radius:24px}.process-photo{left:0;top:0;width:100%;height:290px;object-fit:cover}.process-content{left:22px;right:22px;top:320px;bottom:20px}.process-content h2{font-size:clamp(38px,10vw,52px);line-height:.9;letter-spacing:-1.8px}.process-content>p{font-size:14px;line-height:1.35;max-width:none;margin-top:16px}.steps{margin-top:28px}.step{height:auto;min-height:110px;padding:14px 0;grid-template-columns:38px 1fr;column-gap:6px}.step b{font-size:22px}.step h3{font-size:22px;margin:0 0 8px}.step p{font-size:13px;line-height:1.3}.process-note{position:static;width:auto;margin-top:26px;font-size:11px}.process-button{right:0;bottom:0;padding:12px 19px;font-size:15px}
+      .gallery,.reviews{min-height:520px}.empty-panel{position:relative;left:auto;right:auto;top:auto;height:300px;border-radius:24px;padding:22px}.empty-panel p{font-size:14px;line-height:1.35}.corporate{padding:34px 16px}.corporate-wrap{position:relative;left:auto;right:auto;top:auto;height:560px;border-radius:24px}.corporate-photo{inset:0;width:100%;height:100%;object-position:center}.corporate-shade{inset:0;background:linear-gradient(90deg,rgba(0,0,0,.83),rgba(0,0,0,.28))}.corporate-copy{left:22px;right:18px;top:46px}.corporate-copy .eyebrow{left:20px;top:auto;font-size:12px}.corporate-copy .eyebrow:before{width:14px;left:-20px}.corporate-copy h2{font-size:clamp(38px,10vw,55px);line-height:.9;letter-spacing:-2px;margin-top:20px}.corporate-copy h2 span{margin-top:7px}.corporate-copy p{font-size:15px;line-height:1.3;letter-spacing:-.2px;max-width:400px;margin-top:20px}.corporate-copy .button{height:48px;padding:0 18px;font-size:15px;border-radius:12px;margin-top:26px}
+      .faq .section-title{margin-bottom:26px}.faq-note{position:relative;left:auto;top:auto;font-size:13px;margin:0 0 20px}.faq-list{position:relative;left:auto;right:auto;top:auto}.faq-item{min-height:76px}.faq-question{min-height:76px;padding-right:54px;font-size:15px;line-height:1.25}.faq-icon{right:9px;width:24px;height:24px}.faq-answer{padding-right:20px}.faq-answer p{font-size:13px;line-height:1.5;margin-bottom:18px}.contacts .section-title{margin-bottom:30px}.contact-grid{position:relative;left:auto;top:auto;grid-template-columns:1fr 1fr;grid-template-rows:130px 168px;gap:12px}.contact-card{border-radius:12px;padding:17px 14px}.contact-card label,.contact-card p{font-size:15px}.social-card{gap:10px}.social-links{gap:7px}.social-link{height:42px;min-height:42px;gap:9px;padding:6px 9px;border-radius:9px}.social-icon{width:28px;height:28px;border-radius:7px;font-size:12px}.social-icon svg{width:17px;height:17px}.social-link-copy{gap:1px}.social-link-copy strong{font-size:12px}.social-link-copy small{font-size:9px}.map-placeholder{position:relative;left:auto;top:auto;width:100%;height:260px;margin-top:14px;border-radius:18px}.map-caption{left:10px;right:10px;bottom:10px;gap:8px;padding:10px 11px;border-radius:12px}.map-caption strong{font-size:15px;margin-bottom:3px}.map-caption span{font-size:11px;line-height:1.3}.map-caption .map-hint{font-size:10px!important;padding:6px 8px}.footer{height:auto;min-height:230px;padding:22px;display:flex;flex-wrap:wrap;align-items:flex-start}.footer .brand{position:relative;left:auto;top:auto;flex:1 0 60%;gap:8px}.footer .brand-mark{width:44px;height:44px}.footer-nav{display:none}.footer .button{position:relative;right:auto;top:auto;height:42px;padding:0 14px;font-size:13px;border-radius:10px;margin-left:auto}.legal{position:relative;top:auto;bottom:auto;left:auto;right:auto;width:100%;font-size:10px;line-height:1.4;margin:26px auto 0;white-space:normal}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+  </style>
+<style>
+.brand{flex-basis:24cqw}.brand-mark{width:5.45cqw;height:5.45cqw}.brand-name{font-size:1.12cqw}.brand-name span{font-size:.84cqw}
+.menu-toggle,.mobile-nav{display:none}
+.map-placeholder iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(.88) sepia(.24) brightness(.84) contrast(1.05)}
+.map-caption{pointer-events:none}.map-caption .map-hint{pointer-events:auto;display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
+.call-dialog{width:min(900px,calc(100vw - 48px));max-width:none;padding:0;border:1px solid rgba(215,181,107,.52);border-radius:24px;background:rgba(16,17,18,.97);color:#fff;box-shadow:0 28px 90px rgba(0,0,0,.62);backdrop-filter:blur(24px) saturate(1.1);overflow:hidden}
+.call-dialog::backdrop{background:rgba(0,0,0,.72);backdrop-filter:blur(7px)}
+.call-dialog[open]{animation:callIn .42s cubic-bezier(.2,.8,.2,1) both}
+@keyframes callIn{from{opacity:0;transform:translateY(18px) scale(.97);filter:blur(5px)}to{opacity:1;transform:translateY(0) scale(1);filter:blur(0)}}
+.call-dialog-inner{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:46px;padding:54px}
+.call-dialog-close{position:absolute;right:18px;top:18px;width:40px;height:40px;padding:0;display:grid;place-items:center;border:1px solid rgba(255,255,255,.24);border-radius:50%;background:rgba(255,255,255,.05);color:#fff;cursor:pointer}
+.call-dialog-close svg{width:17px;height:17px;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
+.call-dialog h2{margin:0;font-size:clamp(46px,6vw,72px);line-height:.96;letter-spacing:-.045em}
+.call-dialog h2 span{color:var(--gold)}
+.call-copy{margin:18px 0 0;color:rgba(255,255,255,.74);font-size:15px;line-height:1.5;max-width:360px}
+.call-dialog-contact{display:flex;flex-direction:column;align-items:flex-start;min-width:0}
+.call-number{display:block;color:#fff;font-size:clamp(22px,5vw,30px);font-variant-numeric:tabular-nums}
+.call-hours{margin:8px 0 24px;color:rgba(255,255,255,.58);font-size:13px}
+.call-action{height:48px;padding:0 25px;border-radius:999px;font-size:15px}
+@media(max-width:760px){
+  .hero-header{padding:0 18px;gap:10px}
+  .brand{flex:1 1 auto;gap:8px;min-width:0}
+  .brand-mark{width:48px;height:48px}
+  .brand-name{font-size:11px}.brand-name span{font-size:8.5px}
+  .header-button{margin-left:auto;flex:none}
+  .menu-toggle{display:grid;flex:none;place-content:center;gap:5px;width:42px;height:42px;padding:0;border:1px solid rgba(215,181,107,.46);border-radius:12px;background:rgba(255,255,255,.06);cursor:pointer}
+  .menu-toggle span{display:block;width:17px;height:1.5px;border-radius:2px;background:var(--gold);transition:transform .28s ease,opacity .2s ease}
+  .menu-toggle.is-open span:first-child{transform:translateY(6.5px) rotate(45deg)}
+  .menu-toggle.is-open span:nth-child(2){opacity:0}
+  .menu-toggle.is-open span:last-child{transform:translateY(-6.5px) rotate(-45deg)}
+  .mobile-nav{display:flex;position:absolute;z-index:20;top:calc(100% + 1px);left:0;right:0;padding:10px 18px 16px;flex-direction:column;gap:4px;background:rgba(17,18,19,.98);border-bottom:1px solid rgba(215,181,107,.3);box-shadow:0 20px 34px rgba(0,0,0,.38);opacity:0;visibility:hidden;transform:translateY(-10px);transition:opacity .28s ease,transform .34s cubic-bezier(.2,.8,.2,1),visibility .28s}
+  .mobile-nav.is-open{opacity:1;visibility:visible;transform:translateY(0)}
+  .mobile-nav a{padding:12px 8px;border-bottom:1px solid rgba(255,255,255,.08);font-size:15px;opacity:0;transform:translateY(-5px);transition:opacity .25s ease,transform .3s ease}
+  .mobile-nav.is-open a{opacity:1;transform:translateY(0)}
+  .mobile-nav.is-open a:nth-child(1){transition-delay:.02s}.mobile-nav.is-open a:nth-child(2){transition-delay:.05s}.mobile-nav.is-open a:nth-child(3){transition-delay:.08s}.mobile-nav.is-open a:nth-child(4){transition-delay:.11s}.mobile-nav.is-open a:nth-child(5){transition-delay:.14s}.mobile-nav.is-open a:nth-child(6){transition-delay:.17s}
+  .call-dialog{display:none}.call-dialog-inner{display:block;padding:34px 25px 28px}.call-dialog-close{right:14px;top:14px}
+}
+@media(prefers-reduced-motion:reduce){.call-dialog[open],.mobile-nav,.mobile-nav a,.menu-toggle span{animation:none!important;transition:none!important}}
+</style><style>
+.pricing{height:auto;min-height:0;padding:5.8cqw 7cqw 4.8cqw;overflow:visible;background:#111213;border-top:1px solid rgba(255,255,255,.16)}
+.pricing-content{width:100%;max-width:1460px;margin:0 auto}
+.price-heading{margin-bottom:3.5cqw}
+.price-heading h2{max-width:1100px;margin:0;color:#f5f4f1;font-size:clamp(34px,3.15cqw,60px);line-height:1.16;letter-spacing:-.055em;font-weight:550}
+.price-heading p{margin:1cqw 0 0;color:rgba(255,255,255,.62);font-size:1.45cqw;line-height:1.4;font-weight:300}
+.price-category{margin-top:3.4cqw}
+.price-category h3{margin:0;padding:0 0 .85cqw;border-bottom:1px solid rgba(214,180,106,.55);color:var(--gold);font-size:2.05cqw;line-height:1.2;font-weight:500;letter-spacing:-.025em}
+.price-list{list-style:none;padding:0;margin:0}
+.price-list li{min-height:4.65cqw;display:flex;align-items:center;justify-content:space-between;gap:2cqw;padding:.55cqw 0;border-bottom:1px solid rgba(255,255,255,.16);color:rgba(255,255,255,.9);font-size:1.6cqw;line-height:1.35;font-weight:350}
+.price-list li strong{flex:none;color:var(--gold);font-size:1.72cqw;line-height:1.2;font-weight:550;font-variant-numeric:tabular-nums;white-space:nowrap}
+.price-footnote{max-width:1250px;margin:1.35cqw 0 0;color:rgba(255,255,255,.62);font-size:1.15cqw;line-height:1.55;font-weight:300}
+@media(max-width:760px){.pricing{padding:54px 22px 46px}.price-heading{margin-bottom:32px}.price-heading h2{font-size:clamp(23px,6.6vw,31px);line-height:1.16;letter-spacing:-.9px}.price-heading p{font-size:13px;line-height:1.45;margin-top:10px}.price-category{margin-top:30px}.price-category h3{font-size:18px;padding-bottom:10px}.price-list li{min-height:52px;gap:12px;padding:10px 0;font-size:13px;line-height:1.35}.price-list li strong{font-size:13px}.price-footnote{margin-top:16px;font-size:12.5px;line-height:1.5}}
+</style>
+<style id="riviera-header-and-price-tabs">
+.hero-header .brand{flex:0 0 25cqw;gap:.8cqw}.hero-header .brand-mark{width:7.1cqw;height:6.95cqw}.hero-header .brand-name{font-size:1.42cqw}.hero-header .brand-name span{font-size:1.05cqw}
+.price-tabs{position:relative;display:inline-flex;align-items:center;gap:3px;padding:4px;margin:0 0 22px;border:1px solid rgba(255,255,255,.15);border-radius:999px;background:rgba(255,255,255,.055);isolation:isolate}.price-tab-indicator{position:absolute;z-index:-1;top:4px;bottom:4px;left:0;width:0;border-radius:999px;background:var(--gold);box-shadow:0 2px 12px rgba(214,180,106,.18);transform:translateX(0);transition:transform .62s cubic-bezier(.22,1,.36,1),width .62s cubic-bezier(.22,1,.36,1);pointer-events:none}.price-tab{position:relative;z-index:0;min-height:42px;padding:0 18px;border:1px solid transparent;border-radius:999px;background:transparent;color:rgba(255,255,255,.72);font:inherit;font-size:14px;white-space:nowrap;cursor:pointer;transition:color .28s ease,transform .28s ease}.price-tab-mobile-break{display:none}.price-tab:hover{color:#fff;transform:translateY(-1px)}.price-tab.is-active{color:#111213;font-weight:550}.price-tab:focus-visible{outline:2px solid #d6b46a;outline-offset:3px}.price-category[hidden]{display:none}
+.price-list li strong{max-width:52%;white-space:normal;text-align:right}.price-list li .price-value{display:flex;flex-direction:column;align-items:flex-end;gap:3px;min-width:0;max-width:100%;text-align:right}.price-list li .price-value strong{max-width:none}.price-condition{display:block;color:rgba(255,255,255,.62);font-size:.84em;line-height:1.28;font-weight:300}.price-main{font-variant-numeric:tabular-nums}.price-address{white-space:normal}.price-footnote{max-width:1250px;margin:1.35cqw 0 0;color:rgba(255,255,255,.62);font-size:1.15cqw;line-height:1.55;font-weight:300}
+@media(max-width:760px){.hero-header .brand{flex:1 1 auto;min-width:0;gap:7px}.hero-header .brand-mark{width:60px;height:60px}.hero-header .brand-name{font-size:13px}.hero-header .brand-name span{font-size:9.5px}.price-tabs{display:flex;width:100%;gap:2px;margin-bottom:18px}.price-tab{display:flex;align-items:center;justify-content:center;flex:1;min-width:0;min-height:42px;padding:2px 8px;font-size:clamp(10px,3vw,12px);line-height:1.06;text-align:center;white-space:normal}.price-tab-mobile-break{display:inline}.price-list li strong{max-width:100%;font-size:12px;line-height:1.3}.price-address{display:none}.price-list li{display:grid;grid-template-columns:minmax(0,1fr) minmax(118px,46%);align-items:center}.price-list li>span:first-child{min-width:0;text-wrap:pretty}.price-list li .price-value{gap:2px}.price-list li .price-value strong{font-size:13px}.price-condition{font-size:11px;line-height:1.28}.price-footnote{margin-top:16px;font-size:12.5px;line-height:1.5}.call-dialog-inner{display:block}}
+</style>
+<style id="site-loader-styles">
+html.is-loading,html.is-loading body{overflow:hidden}
+#site-loader{position:fixed;inset:0;z-index:10000;display:grid;place-items:center;overflow:hidden;background:transparent;color:#fff}
+.loader-tiles{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.loader-tile{position:absolute;top:0;height:100%;border-right:1px solid rgba(214,180,106,.12);background:linear-gradient(180deg,#171819 0%,#111213 60%,#151617 100%);transform:translateY(0);will-change:transform}
+.loader-copy{position:relative;z-index:2;text-align:center;transition:opacity .28s ease,transform .4s cubic-bezier(.2,.8,.2,1)}
+.loader-name{display:block;color:#fff;font-size:clamp(17px,2.1vw,28px);font-weight:700;letter-spacing:.11em}
+.loader-subtitle{display:block;margin-top:8px;color:var(--gold);font-size:11px;font-weight:300;letter-spacing:.2em}
+.loader-progress{position:relative;width:116px;height:1px;margin:26px auto 0;overflow:hidden;background:rgba(255,255,255,.16)}
+.loader-progress:after{position:absolute;inset:0 auto 0 -45%;width:42%;background:var(--gold);content:"";animation:loaderSweep 1.15s ease-in-out infinite}
+@keyframes loaderSweep{to{transform:translateX(350%)}}
+#site-loader.is-leaving .loader-tile{transform:translateY(102%);transition:transform .74s cubic-bezier(.45,0,.55,1);transition-delay:var(--tile-delay,0ms)}
+#site-loader.is-leaving .loader-copy{opacity:0;transform:translateY(-8px)}
+@media(prefers-reduced-motion:reduce){.loader-progress:after{animation:none}#site-loader.is-leaving .loader-tile{transition-duration:.01ms!important;transition-delay:0ms!important}.loader-copy{transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+  <div id="site-loader" role="status" aria-live="polite" aria-label="Загрузка сайта">
+    <div class="loader-copy"><span class="loader-name">RIVIERA DRIVE</span><span class="loader-subtitle">АВТОТЕХЦЕНТР</span><div class="loader-progress" aria-hidden="true"></div></div>
+    <div class="loader-tiles" aria-hidden="true"></div>
+  </div>
+  <main class="wrap">
+    <section class="section hero" id="top" aria-label="Riviera Drive — автотехцентр">
+      <img class="hero-photo" src="assets/hero-car.webp" alt="" loading="eager" fetchpriority="high" decoding="async">
+      <div class="hero-shade"></div>
+      <header class="hero-header">
+        <a class="brand" href="#top" aria-label="Riviera Drive — на главную"><img class="brand-mark" src="assets/riviera-logo.webp" alt="" loading="eager" decoding="async"><span class="brand-name">RIVIERA DRIVE<span>АВТОТЕХЦЕНТР</span></span></a>
+        <nav class="nav" aria-label="Главная навигация"><a href="#services">Услуги</a><a href="#pricing">Цены</a><a href="#corporate">Компаниям</a><a href="#contacts">Контакты</a></nav>
+        <a class="phone" href="tel:+79815408323">+7 981 540-83-23</a>
+        <a class="button header-button" href="tel:+79815408323" data-call-dialog>Связаться</a><button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-nav"><span></span><span></span><span></span></button><nav class="mobile-nav" id="mobile-nav" aria-label="Мобильная навигация" aria-hidden="true"><a href="#services">Услуги</a><a href="#pricing">Цены</a><a href="#approach">Принципы</a><a href="#process">Как работаем</a><a href="#corporate">Компаниям</a><a href="#faq">Вопросы</a><a href="#contacts">Контакты</a></nav>
+      </header>
+      <div class="hero-content">
+        
+        <h1>Ремонт<br>и обслуживание<span class="gold">автомобилей</span></h1>
+        <p class="hero-copy">Слесарный и малярно-кузовный ремонт —<br>в одном месте. Честная смета и понятный план ремонта.</p>
+        <div class="hero-actions"><a class="button" href="tel:+79815408323" data-call-dialog>Получить консультацию</a><a class="text-link" href="#services">Наши услуги</a></div>
+      </div>
+      <div class="hours"><strong>10:00 — 20:00</strong><span>Работаем ежедневно</span></div>
+    </section>
+    <div class="ticker" aria-label="Преимущества"><div class="ticker-track">
+      <span>✦</span><span>Ривьера Драйв</span><span>✦</span><span>Честные расчёты</span><span>✦</span><span>Комплексный ремонт</span><span>✦</span><span>Безналичная оплата</span><span>✦</span><span>Ривьера Драйв</span><span>✦</span><span>Честные расчёты</span><span>✦</span><span>Комплексный ремонт</span><span>✦</span><span>Безналичная оплата</span>
+    </div></div>
+    <section class="section services" id="services">
+      <h2 class="section-title">Основные <span class="gold">услуги</span></h2>
+      <div class="service-grid">
+        <article class="service-card reveal" data-service="mechanical" role="button" tabindex="0" aria-haspopup="dialog" aria-label="Посмотреть услуги: слесарный ремонт"><h3>Слесарный ремонт</h3><p>Диагностика и ремонт основных узлов автомобиля. Объём работ согласуем заранее.</p><img src="assets/service-mechanical-tools.webp" alt="" loading="lazy" decoding="async"><span class="service-card-action">Посмотреть услуги</span></article>
+        <article class="service-card reveal" data-service="bodywork" role="button" tabindex="0" aria-haspopup="dialog" aria-label="Посмотреть услуги: малярно-кузовные работы"><h3>Малярно-кузовные<br>работы</h3><p>Восстановление кузовных элементов и аккуратная подготовка к покраске.</p><img src="assets/service-paint-body.webp" alt="" loading="lazy" decoding="async"><span class="service-card-action">Посмотреть услуги</span></article>
+        
+      </div>
+    </section>
+        
+    <section class="section principles" id="approach">
+      <h2 class="section-title">Сервис, которому<br><span class="gold">можно доверять</span></h2>
+      <p class="principle-intro">Объясняем, что действительно нужно автомобилю,<br>согласуем перечень работ и стоимость до начала ремонта.</p>
+      <div class="principle-cards">
+        <article class="principle reveal"><small>1 / принцип</small><h3>Прозрачный расчёт<br>до начала работ</h3></article>
+        <article class="principle reveal"><small>2 / принцип</small><h3>Без навязанных услуг</h3></article>
+        <article class="principle reveal"><small>3 / принцип</small><h3>Ремонт в одном месте</h3></article>
+      </div>
+    </section>
+    <section class="section process" id="process"><div class="process-card">
+      <img class="process-photo" src="assets/estimate-mechanic.webp" alt="Автомобиль в сервисе" loading="lazy" decoding="async">
+      <div class="process-content"><h2>Смета начинается<br><span class="gold">с ясности.</span></h2><p>Сначала уточняем задачу и определяем необходимый объём. Затем объясняем состав работ и расчёт — до начала ремонта.</p>
+        <div class="steps">
+          <article class="step"><b>01</b><div><h3>Разбираемся</h3><p>Выясняем, что беспокоит автомобиль и какие работы нужны.</p></div></article>
+          <article class="step"><b>02</b><div><h3>Объясняем</h3><p>Разбираем каждый пункт плана и расчёт простым языком.</p></div></article>
+          <article class="step"><b>03</b><div><h3>Согласуем</h3><p>Начинаем ремонт после согласования перечня работ.</p></div></article>
+        </div>
+        <div class="process-note">Легковые авто и отдельные виды лёгкого коммерческого транспорта</div><a class="button process-button" href="#services">Все услуги</a>
+      </div>
+    </div></section>
+    <section class="section pricing" id="pricing" aria-labelledby="price-heading-title">
+      <div class="pricing-content">
+        <header class="price-heading"><h2 id="price-heading-title">Цены на популярные работы</h2><p>Легковые автомобили · Ежедневно</p></header>
+        <div class="price-tabs" role="tablist" aria-label="Выберите прайс">
+          <span class="price-tab-indicator" aria-hidden="true"></span>
+          <button class="price-tab is-active" id="price-tab-mechanical" type="button" role="tab" aria-selected="true" aria-controls="price-panel-mechanical">Слесарный ремонт</button>
+          <button class="price-tab" id="price-tab-bodywork" type="button" role="tab" aria-selected="false" aria-controls="price-panel-bodywork" tabindex="-1">Малярно-кузовные<br class="price-tab-mobile-break"> работы</button>
+        </div>
+        <section class="price-category" id="price-panel-mechanical" role="tabpanel" aria-labelledby="price-tab-mechanical">
+          <ul class="price-list">
+            <li><span>Диагностика</span><span class="price-value"><strong class="price-main">1 150 ₽</strong><small class="price-condition"><span class="gold">Бесплатно</span> при заказе ремонта</small></span></li>
+            <li><span>Замена масла и&nbsp;масляного фильтра</span><span class="price-value"><strong class="price-main">Бесплатно</strong><small class="price-condition">при покупке у&nbsp;нас</small></span></li>
+            <li><span>Замена рулевой рейки</span><strong>от&nbsp;12 000 ₽</strong></li>
+            <li><span>Замена ремня ГРМ</span><strong>от&nbsp;14 000 ₽</strong></li>
+            <li><span>Замена сцепления</span><strong>от&nbsp;15 000 ₽</strong></li>
+            <li><span>Замена колодок</span><strong>1 850 ₽</strong></li>
+            <li><span>Замена тормозных дисков</span><strong>4 700 ₽</strong></li>
+            <li><span>Замена ступичного подшипника</span><strong>3 450 ₽</strong></li>
+            <li><span>Замена амортизатора</span><strong>4 150 ₽</strong></li>
+            <li><span>Замена стойки стабилизатора</span><strong>1 610 ₽</strong></li>
+            <li><span>Замена рулевого наконечника</span><strong>1 380 ₽</strong></li>
+          </ul>
+        </section>
+        <section class="price-category" id="price-panel-bodywork" role="tabpanel" aria-labelledby="price-tab-bodywork" hidden>
+          <ul class="price-list">
+            <li><span>Ремонт элемента</span><strong>от 1 000 ₽</strong></li>
+            <li><span>Покраска бампера с&nbsp;материалами</span><strong>18 000 ₽</strong></li>
+            <li><span>Покраска капота с&nbsp;материалами</span><strong>25 000 ₽</strong></li>
+            <li><span>Покраска двери с&nbsp;материалами</span><strong>18 000 ₽</strong></li>
+            <li><span>Покраска крыши с&nbsp;материалами</span><strong>40 000 ₽</strong></li>
+            <li><span>Покраска порога с&nbsp;материалами</span><strong>18 000 ₽</strong></li>
+            <li><span>Покраска крышки багажника с&nbsp;материалами</span><strong>18 000 ₽</strong></li>
+            <li><span>Снятие и&nbsp;установка элемента</span><strong>2 000 ₽</strong></li>
+            <li><span>Замена навесного элемента: дверь, бампер, капот</span><strong>4 000 ₽</strong></li>
+            <li><span>Замена порога</span><strong>15 000 ₽</strong></li>
+            <li><span>Замена арки</span><strong>10 000 ₽</strong></li>
+          </ul>
+        </section>
+        <p class="price-footnote">Стоимость зависит от модели автомобиля, состояния узла и объёма работ. Точная стоимость определяется после осмотра и дефектовки. Информация носит справочный характер и не является публичной офертой (п. 1 ст. 437 ГК РФ).</p>
+      </div>
+    </section>
+    <section class="section corporate" id="corporate"><div class="corporate-wrap"><img class="corporate-photo" src="assets/fleet-service.webp" alt="Автомобиль для корпоративного обслуживания" loading="lazy" decoding="async"><div class="corporate-shade"></div><div class="corporate-copy"><h2>Сервис для вашего<span class="gold">автопарка</span></h2><p>Разные виды ремонта в одном месте, безналичная оплата и понятное взаимодействие для компаний с собственным транспортом.</p><a class="button" href="tel:+79815408323" data-call-dialog>Связаться</a></div></div></section>
+    <section class="section faq" id="faq"><h2 class="section-title">Часто <span class="gold">спрашивают</span></h2><p class="faq-note">Если не нашли нужный ответ, позвоните нам.</p>
+      <div class="faq-list">
+        <details class="faq-item"><summary class="faq-question">Какие автомобили вы обслуживаете?<span class="faq-icon"><img src="assets/faq-plus.svg" alt="" loading="lazy" decoding="async"></span></summary><div class="faq-answer"><div><p>Обслуживаем легковые автомобили и отдельные виды лёгкого коммерческого транспорта. Позвоните нам — уточним, сможем ли помочь с вашей моделью.</p></div></div></details>
+        <details class="faq-item"><summary class="faq-question">Можно оплатить безналично?<span class="faq-icon"><img src="assets/faq-plus.svg" alt="" loading="lazy" decoding="async"></span></summary><div class="faq-answer"><div><p>Да, доступна безналичная оплата. Для корпоративных клиентов заранее согласуем удобный порядок расчёта.</p></div></div></details>
+        <details class="faq-item"><summary class="faq-question">Как узнать стоимость?<span class="faq-icon"><img src="assets/faq-plus.svg" alt="" loading="lazy" decoding="async"></span></summary><div class="faq-answer"><div><p>Сначала уточним задачу и необходимый объём работ, затем объясним состав сметы. Начинаем ремонт после согласования стоимости и перечня работ.</p></div></div></details>
+        <details class="faq-item"><summary class="faq-question">Как записаться на обслуживание?<span class="faq-icon"><img src="assets/faq-plus.svg" alt="" loading="lazy" decoding="async"></span></summary><div class="faq-answer"><div><p>Позвоните нам по номеру на сайте. Обсудим задачу и подскажем, когда можно подъехать.</p></div></div></details>
+        <details class="faq-item"><summary class="faq-question">Нужно ли записываться заранее?<span class="faq-icon"><img src="assets/faq-plus.svg" alt="" loading="lazy" decoding="async"></span></summary><div class="faq-answer"><div><p>Лучше позвонить перед приездом: оператор уточнит возможность принять автомобиль и сориентирует по времени.</p></div></div></details>
+        <details class="faq-item"><summary class="faq-question">Какие работы выполняет автотехцентр?<span class="faq-icon"><img src="assets/faq-plus.svg" alt="" loading="lazy" decoding="async"></span></summary><div class="faq-answer"><div><p>Основные направления — слесарный и малярно-кузовной ремонт. Нажмите «Посмотреть услуги» в карточке, чтобы увидеть перечень работ.</p></div></div></details>
+        <details class="faq-item"><summary class="faq-question">Когда начинается ремонт автомобиля?<span class="faq-icon"><img src="assets/faq-plus.svg" alt="" loading="lazy" decoding="async"></span></summary><div class="faq-answer"><div><p>Сначала уточняем объём работ, объясняем смету и согласуем перечень. Ремонт начинаем после вашего согласия.</p></div></div></details>
+        <details class="faq-item"><summary class="faq-question">Работаете ли вы с корпоративными автопарками?<span class="faq-icon"><img src="assets/faq-plus.svg" alt="" loading="lazy" decoding="async"></span></summary><div class="faq-answer"><div><p>Да. Обсудим обслуживание автомобилей компании и удобный порядок взаимодействия. Доступна безналичная оплата.</p></div></div></details>
+      </div>
+    </section>
+    <section class="section contacts" id="contacts"><h2 class="section-title">Контакты <span class="gold">и адрес</span></h2>
+      <div class="contact-grid">
+        <div class="contact-card"><label>Адрес</label><p>Днепропетровская улица, 67В</p></div><div class="contact-card"><label>Телефон</label><p><a href="tel:+79815408323">+7 981 540-83-23</a></p></div>
+        <div class="contact-card"><label>Режим работы</label><p>Ежедневно, с 10:00 до 20:00</p></div><div class="contact-card social-card"><label>Мессенджеры и соцсети</label><div class="social-links"><a class="social-link" href="https://instagram.com/rivieradrivespb" target="_blank" rel="noopener noreferrer" aria-label="Instagram Riviera Drive"><span class="social-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5.2"/><circle cx="12" cy="12" r="4.1"/><circle cx="17.8" cy="6.5" r=".8" fill="currentColor" stroke="none"/></svg></span><span class="social-link-copy"><strong>Instagram</strong><small>@rivieradrivespb</small></span></a><a class="social-link" href="https://vk.ru/riviera_drive_spb" target="_blank" rel="noopener noreferrer" aria-label="ВКонтакте Riviera Drive"><span class="social-icon" aria-hidden="true">VK</span><span class="social-link-copy"><strong>ВКонтакте</strong><small>Riviera Drive</small></span></a></div></div>
+      </div><div class="map-placeholder"><iframe src="https://yandex.ru/map-widget/v1/?ll=30.355107%2C59.908746&amp;z=16&amp;pt=30.355107%2C59.908746,pm2rdm" title="Карта Riviera Drive — Днепропетровская улица, 67В" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
+    </section>
+    <dialog class="call-dialog" id="call-dialog" aria-labelledby="call-title">
+      <div class="call-dialog-inner">
+        <button class="call-dialog-close" type="button" aria-label="Закрыть окно"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m5 5 10 10M15 5 5 15"/></svg></button>
+        <div class="call-dialog-message"><h2 id="call-title">Позвоните<br><span>сегодня</span></h2><p class="call-copy">Расскажите, что случилось с автомобилем. Подскажем, с чего начать.</p></div>
+        <div class="call-dialog-contact"><a class="call-number" href="tel:+79815408323">+7 981 540-83-23</a><p class="call-hours">Ежедневно · 10:00–20:00</p><a class="button call-action" href="tel:+79815408323">Позвонить</a></div>
+      </div>
+    </dialog>    <dialog class="service-dialog" id="service-dialog" aria-label="Выберите услугу">
+      <div class="service-dialog-inner">
+        <button class="service-dialog-close" type="button" aria-label="Закрыть окно"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m5 5 10 10M15 5 5 15"/></svg></button>
+        <div class="service-dialog-heading"><p>Направления автотехцентра</p><h2 id="service-dialog-title"></h2><span id="service-dialog-intro">Выберите направление, чтобы узнать, какие работы выполняются.</span></div>
+        <div class="service-options" id="service-options"></div>
+        <div class="service-detail" id="service-detail" aria-live="polite">
+          <button class="service-back" type="button">← Все направления</button>
+          <h3 id="service-detail-title"></h3>
+          <p id="service-detail-copy"></p>
+          <p class="service-detail-label">В работе могут быть задействованы:</p>
+          <ul class="service-detail-list" id="service-detail-list"></ul>
+</div>
+        <a class="button service-contact" href="tel:+79815408323" data-call-dialog>Связаться</a>
+      </div>
+    </dialog>
+    <footer class="footer">
+      <a class="brand" href="#top" aria-label="Riviera Drive — на главную"><img class="brand-mark" src="assets/riviera-logo.webp" alt="" loading="lazy" decoding="async"><span class="brand-name">RIVIERA DRIVE<span>АВТОТЕХЦЕНТР</span></span></a><nav class="footer-nav" aria-label="Навигация в подвале"><a href="#services">Услуги</a><a href="#pricing">Цены</a><a href="#contacts">Контакты</a></nav><a class="button" href="tel:+79815408323" data-call-dialog>Связаться</a>
+      <p class="legal">Информация на сайте носит информационный характер и не является публичной офертой, определяемой положениями Статьи 437 (2) Гражданского кодекса РФ.</p>
+    </footer>
+  </main>
+  <script>
+    const siteLoader=document.querySelector('#site-loader');
+    if(siteLoader){
+      const tileLayer=siteLoader.querySelector('.loader-tiles');
+      const tileCount=12;
+      for(let index=0;index<tileCount;index++){
+        const tile=document.createElement('span');
+        const center=Math.floor((tileCount-1)/2);
+        tile.className='loader-tile';
+        tile.style.left=`${(index*100)/tileCount}%`;
+        tile.style.width=`calc(${100/tileCount}% + 1px)`;
+        tile.style.setProperty('--tile-delay',`${Math.abs(index-center)*42}ms`);
+        tileLayer.append(tile);
+      }
+      const loaderStart=performance.now();
+      let loaderClosed=false;
+      const closeLoader=()=>{
+        if(loaderClosed)return;
+        loaderClosed=true;
+        siteLoader.classList.add('is-leaving');
+        const reducedMotion=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        window.setTimeout(()=>{siteLoader.remove();document.documentElement.classList.remove('is-loading')},reducedMotion?60:1050);
+      };
+      const fallbackTimer=window.setTimeout(closeLoader,10000);
+      const onPageLoaded=()=>{
+        window.clearTimeout(fallbackTimer);
+        window.setTimeout(closeLoader,Math.max(0,520-(performance.now()-loaderStart)));
+      };
+      if(document.readyState==='complete')onPageLoaded();
+      else window.addEventListener('load',onPageLoaded,{once:true});
+    }
+    // FAQ позволяет раскрывать каждый ответ отдельно; клавиатура поддерживается нативным summary.
+    const faqItems=[...document.querySelectorAll('.faq-item')];
+    faqItems.forEach(item=>item.addEventListener('toggle',()=>{ if(item.open) faqItems.filter(other=>other!==item).forEach(other=>other.open=false); }));
+    const priceTabs=[...document.querySelectorAll('.price-tab')];
+    const priceTabList=document.querySelector('.price-tabs');
+    const priceIndicator=document.querySelector('.price-tab-indicator');
+    const movePriceIndicator=(tab,animate=true)=>{if(!tab||!priceIndicator)return;const x=tab.getBoundingClientRect().left-priceTabList.getBoundingClientRect().left-priceTabList.clientLeft;if(!animate)priceIndicator.style.transition='none';priceIndicator.style.width=`${tab.getBoundingClientRect().width}px`;priceIndicator.style.transform=`translateX(${x}px)`;if(!animate)requestAnimationFrame(()=>priceIndicator.style.removeProperty('transition'))};
+    const setPriceTab=tab=>{priceTabs.forEach(item=>{const selected=item===tab;item.classList.toggle('is-active',selected);item.setAttribute('aria-selected',String(selected));item.tabIndex=selected?0:-1;const panel=document.getElementById(item.getAttribute('aria-controls'));panel.hidden=!selected;if(selected){panel.animate?.([{opacity:0,transform:'translateY(8px)'},{opacity:1,transform:'translateY(0)'}],{duration:420,easing:'cubic-bezier(.22,1,.36,1)'});}});movePriceIndicator(tab)};
+    priceTabs.forEach((tab,index)=>{tab.addEventListener('click',()=>setPriceTab(tab));tab.addEventListener('keydown',event=>{if(event.key==='ArrowRight'||event.key==='ArrowLeft'){event.preventDefault();const step=event.key==='ArrowRight'?1:-1;const next=priceTabs[(index+step+priceTabs.length)%priceTabs.length];setPriceTab(next);next.focus()}})});
+    movePriceIndicator(priceTabs.find(tab=>tab.getAttribute('aria-selected')==='true'),false);
+    window.addEventListener('resize',()=>movePriceIndicator(priceTabs.find(tab=>tab.getAttribute('aria-selected')==='true'),false));
+    const serviceCatalog={
+      mechanical:{title:'Слесарный ремонт',items:[
+        ['Ремонт двигателя','Проверяем двигатель, определяем причину неисправности и согласуем объём ремонта.',['Диагностика двигателя','Система охлаждения','Система смазки','Навесное оборудование']],
+        ['Техническое обслуживание','Проводим плановое обслуживание автомобиля и замену расходных материалов.',['Моторное масло','Масляный и воздушный фильтры','Фильтр салона','Проверка основных узлов']],
+        ['Ходовая часть и рулевое управление','Ищем неисправности подвески и рулевого управления, затем согласуем необходимые работы.',['Амортизаторы и пружины','Рычаги и сайлентблоки','Шаровые опоры','Рулевые тяги и наконечники']],
+        ['Трансмиссия','Диагностируем неисправности и согласуем ремонт или замену элементов трансмиссии.',['Сцепление','Коробка передач','Приводы и ШРУСы','Карданный вал']],
+        ['Тормозная система','Проверяем состояние тормозов и обслуживаем или ремонтируем неисправные элементы.',['Тормозные колодки','Тормозные диски','Суппорты','Тормозные шланги']],
+        ['Автоэлектрика','Находим неисправности электрических систем автомобиля и согласуем их устранение.',['Аккумулятор','Стартер и генератор','Проводка','Датчики и электрооборудование']],
+        ['Заправка кондиционера','Проверяем систему кондиционирования и выполняем заправку при необходимости.',['Проверка работы кондиционера','Заправка системы','Поиск причин слабого охлаждения']],
+        ['Шиномонтаж','Выполняем снятие, установку и балансировку колёс.',['Сезонная смена шин','Монтаж и демонтаж шин','Балансировка колёс']],
+        ['Ремонт глушителя','Осматриваем выхлопную систему и согласуем ремонт повреждённых элементов.',['Глушитель','Соединения и крепления','Элементы выхлопной системы']]
+      ]},
+      bodywork:{title:'Малярно-кузовные работы',items:[
+        ['Окраска автомобиля','Окрашиваем отдельные кузовные детали или несколько элементов. Подходящий способ подготовки и окраски уточняем по материалу детали и её состоянию.',['Капот','Крыша','Двери','Передние крылья','Задние крылья','Передний и задний бамперы','Крышка или дверь багажника','Пороги и накладки','Корпуса зеркал','Молдинги и спойлеры']],
+        ['Кузовной ремонт','Восстанавливаем повреждённые кузовные элементы после осмотра и согласования объёма работ.',['Вмятины и заломы','Повреждённые панели','Двери и крылья','Капот и крышка багажника']],
+        ['Восстановление геометрии кузова','Оцениваем деформации после удара и согласуем работы по восстановлению положения кузовных элементов.',['Кузовные панели','Проёмы дверей','Зазоры между деталями','Точки крепления элементов']],
+        ['Ремонт бамперов и пластиковых элементов','Проверяем, можно ли восстановить пластиковую деталь, и согласуем ремонт или замену.',['Передний и задний бамперы','Крепления и кронштейны','Накладки и молдинги','Пластиковые кузовные детали']],
+        ['Замена стёкол','Подбираем подходящее стекло и выполняем его замену.',['Лобовое стекло','Боковые стёкла','Заднее стекло']],
+        ['Полировка кузова и фар','Полируем кузовные поверхности и фары; результат зависит от глубины повреждений и состояния покрытия.',['Кузовные панели','Лакокрасочное покрытие','Рассеиватели фар']],
+        ['Премиальная окраска','Обсуждаем задачу, подготавливаем поверхность и согласуем этапы окраски и финишной обработки.',['Окраска отдельных деталей','Окраска нескольких элементов','Подбор оттенка по согласованию']],
+        ['Локальная окраска','Окрашиваем небольшой повреждённый участок, если состояние детали позволяет обойтись без окраски всей поверхности.',['Сколы','Царапины','Небольшие потёртости','Локальные повреждения покрытия']]
+      ]}
+    };
+    const callDialog=document.querySelector('#call-dialog');
+    document.querySelectorAll('[data-call-dialog]').forEach(link=>link.addEventListener('click',event=>{if(window.matchMedia('(max-width:760px)').matches)return;event.preventDefault();callDialog.showModal()}));
+    document.querySelector('.call-dialog-close').addEventListener('click',()=>callDialog.close());
+    callDialog.addEventListener('click',event=>{if(event.target===callDialog)callDialog.close()});
+    const menuToggle=document.querySelector('.menu-toggle');
+    const mobileNav=document.querySelector('#mobile-nav');
+    const closeMobileMenu=()=>{menuToggle.classList.remove('is-open');menuToggle.setAttribute('aria-expanded','false');menuToggle.setAttribute('aria-label','Открыть меню');mobileNav.classList.remove('is-open');mobileNav.setAttribute('aria-hidden','true')};
+    menuToggle.addEventListener('click',()=>{const open=menuToggle.getAttribute('aria-expanded')!=='true';menuToggle.classList.toggle('is-open',open);menuToggle.setAttribute('aria-expanded',String(open));menuToggle.setAttribute('aria-label',open?'Закрыть меню':'Открыть меню');mobileNav.classList.toggle('is-open',open);mobileNav.setAttribute('aria-hidden',String(!open))});
+    mobileNav.querySelectorAll('a').forEach(link=>link.addEventListener('click',closeMobileMenu));
+    document.addEventListener('keydown',event=>{if(event.key==='Escape')closeMobileMenu()});    const serviceDialog=document.querySelector('#service-dialog');
+    const serviceTitle=document.querySelector('#service-dialog-title');
+    const serviceOptions=document.querySelector('#service-options');
+    const serviceDetailTitle=document.querySelector('#service-detail-title');
+    const serviceDetailCopy=document.querySelector('#service-detail-copy');
+    const serviceDetailList=document.querySelector('#service-detail-list');
+    let lastServiceTrigger=null;
+    const openServiceMenu=card=>{
+      const catalog=serviceCatalog[card.dataset.service];
+      if(!catalog)return;
+      lastServiceTrigger=card;
+      serviceTitle.textContent=catalog.title;
+      serviceOptions.replaceChildren(...catalog.items.map(([name,description,details])=>{
+        const option=document.createElement('button');
+        option.type='button';option.className='service-option';option.textContent=name;
+        option.addEventListener('click',()=>{serviceDetailTitle.textContent=name;serviceDetailCopy.textContent=description;serviceDetailList.replaceChildren(...details.map(detail=>{const item=document.createElement('li');item.textContent=detail;return item}));serviceDialog.classList.add('is-detail');document.querySelector('.service-back').focus()});
+        return option;
+      }));
+      serviceDialog.classList.remove('is-detail');
+      serviceDialog.showModal();
+    };
+    document.querySelectorAll('.service-card[data-service]').forEach(card=>{
+      card.addEventListener('click',()=>openServiceMenu(card));
+      card.addEventListener('keydown',event=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();openServiceMenu(card)}});
+    });
+    document.querySelector('.service-dialog-close').addEventListener('click',()=>serviceDialog.close());
+    document.querySelector('.service-back').addEventListener('click',()=>{serviceDialog.classList.remove('is-detail');serviceOptions.querySelector('button')?.focus()});
+    serviceDialog.addEventListener('close',()=>lastServiceTrigger?.focus());
+    serviceDialog.addEventListener('click',event=>{if(event.target===serviceDialog)serviceDialog.close()});
+    const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('in-view');observer.unobserve(entry.target)}}),{threshold:.12});
+    document.querySelectorAll('.section .eyebrow,.section .section-title,.hero-content>*,.principle-intro,.process-content h2,.process-content>p,.step h3,.step p,.faq-question,.contact-card label,.contact-card p').forEach((node,index)=>{node.classList.add('reveal-text');node.style.setProperty('--reveal-delay',((index%4)*70)+'ms')});
+    document.querySelectorAll('.reveal,.reveal-text').forEach(node=>observer.observe(node));
+    document.querySelectorAll('a[href^="#"]').forEach(link=>link.addEventListener('click',event=>{const target=document.querySelector(link.getAttribute('href'));if(target){event.preventDefault();target.scrollIntoView({behavior:'smooth',block:'start'});history.replaceState(null,'',link.getAttribute('href'));}}));
+  </script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
